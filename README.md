@@ -1,9 +1,18 @@
-Hi there 👋
+# Dan Sorensen
 
-I'm Dan Sorensen, a cybersecurity engineer and CISO focused on AI security and governance. Through Nexus Security Advisors I help organizations with vCISO, cybersecurity, and AI governance work.
+**CISO · AI security and governance · cybersecurity engineering**
 
-🔭 I'm currently an OWASP AI Exchange contributor and a volunteer program manager for the Agent Control Standard (ACS) project in the GenAI Security Project.
+I build practical controls for agentic AI and help security teams run them. Through [Nexus Security Advisors](https://nexussecurityadvisors.com) I work with organizations on vCISO, cybersecurity, and AI governance.
 
-🌱 I'm learning about securing agentic AI, tool use, and the harnesses around it.
+## Focus
+- AI security and governance: shadow AI discovery, agent control, and mapping to NIST AI RMF, ISO/IEC 42001, and the OWASP Top 10 for LLMs
+- Threat-informed defense: CTI hunt loops and ATT&CK/ATLAS-driven detection
+- Compliance engineering: NIST CSF 2.0, CMMC, and control crosswalks
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/cisodan), [X](https://x.com/CISO_Dan), or at [DanSorensen.info](https://DanSorensen.info).
+## Now
+- OWASP AI Exchange contributor and working-team member
+- Volunteer program manager, [Agent Control Standard](https://github.com/GenAI-Security-Project/agent-control-standard), GenAI Security Project
+- Co-author, *Advanced Cyber Threat Intelligence and Hunting*
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/cisodan) · [X](https://x.com/CISO_Dan) · [DanSorensen.info](https://DanSorensen.info)
